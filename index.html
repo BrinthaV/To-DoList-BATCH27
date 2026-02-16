@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+        <div class="image">
+            <h4>Find perfect plan for your Life....</h4>
+        </div>
+        <div class="todo-app-img">
+            <h3 style="color:#5f1a38">Beautiful plans that encourage you to get creative and smart!!</h3>
+            <div class="todo-app">
+                <h1>To-Do List</h1>
+                <img class="pending-image" id="pending" src="todolisticon1.jpg" alt="image" style="width:20%">
+                <img class="success-image" id="success" src="todo_success.jpg" alt="image" style="width:20% ; display:none">
+                <div class="taskBar">
+                    Task Completion Details:
+                    <div class="completedTasks" id="completedTasks">0</div>/
+                    <div class="noOfTasks" id="noOfTasks">0</div>
+                </div>
+                <form class="input-area">
+                    <input type="text" id="task-input" placeholder="Add a new task...">
+                    <button type="submit" id="add-task-btn"><i class="fa-solid fa-plus"></i></button>
+                    <a id="SpeechRecognition"><i class="fa fa-microphone" style="font-size:20px; cursor: pointer;"></i></a>
+                </form>
+                <div class="todos-container">
+                    <ul id="task-list"></ul>
+                </div>
+                
+            </div>
+        </div>
+   </div>
+   <script src="index.js"></script> 
+</body>
+</html>
